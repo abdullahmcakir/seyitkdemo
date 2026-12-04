@@ -1,0 +1,522 @@
+[
+  {
+    "id": "p-gunluk-sut",
+    "slug": "gunluk-inek-sutu",
+    "name": "Günlük İnek Sütü",
+    "category": "sut",
+    "description": "Sabah sağımından gelen, düşük ısıda pastörize edilen tam yağlı inek sütü. Cam şişede, soğuk zincirle kapınıza.",
+    "art": "bottle",
+    "tone": "#E8EEF2",
+    "tag": "İNEK",
+    "badge": "Her sabah",
+    "variants": [
+      {
+        "id": "v-sut-1l",
+        "name": "1 L",
+        "price": 85,
+        "inStock": true
+      },
+      {
+        "id": "v-sut-2l",
+        "name": "2 L",
+        "price": 160,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/gunluk-inek-sutu.jpg"
+  },
+  {
+    "id": "p-manda-sutu",
+    "slug": "manda-sutu",
+    "name": "Manda Sütü",
+    "category": "sut",
+    "description": "Yoğun kıvamlı, yüksek yağlı manda sütü. Kaymak tutmak ve sütlü tatlılar için birebir.",
+    "art": "bottle",
+    "tone": "#EFE7D6",
+    "tag": "MANDA",
+    "variants": [
+      {
+        "id": "v-manda-1l",
+        "name": "1 L",
+        "price": 140,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/manda-sutu.jpg"
+  },
+  {
+    "id": "p-keci-sutu",
+    "slug": "keci-sutu",
+    "name": "Keçi Sütü",
+    "category": "sut",
+    "description": "Meradan dönen keçilerin sabah sütü. Hafif, sindirimi kolay; düşük ısıda pastörize edilip cam şişede gelir.",
+    "art": "bottle",
+    "tone": "#EEF0E6",
+    "tag": "KEÇİ",
+    "variants": [
+      {
+        "id": "v-keci-1l",
+        "name": "1 L",
+        "price": 120,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/keci-sutu.jpg"
+  },
+  {
+    "id": "p-kefir",
+    "slug": "kefir",
+    "name": "Kefir",
+    "category": "sut",
+    "description": "Kefir danesiyle 24 saat mayalanan, hafif ekşi ve köpüklü probiyotik içecek.",
+    "art": "bottle",
+    "tone": "#E8EEF2",
+    "tag": "KEFİR",
+    "badge": "Yeni",
+    "variants": [
+      {
+        "id": "v-kefir-1l",
+        "name": "1 L",
+        "price": 95,
+        "inStock": true
+      },
+      {
+        "id": "v-kefir-500",
+        "name": "500 ml",
+        "price": 55,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/kefir.jpg"
+  },
+  {
+    "id": "p-suzme-yogurt",
+    "slug": "suzme-yogurt",
+    "name": "Süzme Yoğurt",
+    "category": "yogurt-ayran",
+    "description": "Bez torbada süzülen, kaşıkta duran yoğun kıvamlı yoğurt. Katkısız, ev mayasıyla.",
+    "art": "jar",
+    "tone": "#F3EEE2",
+    "tag": "SÜZME",
+    "badge": "Çok satan",
+    "variants": [
+      {
+        "id": "v-suzme-500",
+        "name": "500 g",
+        "price": 120,
+        "inStock": true
+      },
+      {
+        "id": "v-suzme-1kg",
+        "name": "1 kg",
+        "price": 220,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/suzme-yogurt.jpg"
+  },
+  {
+    "id": "p-kaymakli-yogurt",
+    "slug": "kaymakli-tava-yogurdu",
+    "name": "Kaymaklı Tava Yoğurdu",
+    "category": "yogurt-ayran",
+    "description": "Geniş tavada mayalanan, üstü kalın kaymak bağlayan geleneksel yoğurt.",
+    "art": "tray",
+    "tone": "#E9E2CF",
+    "variants": [
+      {
+        "id": "v-tava-1kg",
+        "name": "1 kg",
+        "price": 175,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/kaymakli-tava-yogurdu.jpg"
+  },
+  {
+    "id": "p-yayik-ayrani",
+    "slug": "yayik-ayrani",
+    "name": "Yayık Ayranı",
+    "category": "yogurt-ayran",
+    "description": "Yayıkta çalkalanan, köpüklü ve hafif tuzlu ayran.",
+    "art": "cup",
+    "tone": "#E5ECE6",
+    "variants": [
+      {
+        "id": "v-ayran-1l",
+        "name": "1 L",
+        "price": 65,
+        "inStock": true
+      },
+      {
+        "id": "v-ayran-6x",
+        "name": "6 × 250 ml",
+        "price": 110,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/yayik-ayrani.jpg"
+  },
+  {
+    "id": "p-keci-yogurdu",
+    "slug": "keci-yogurdu",
+    "name": "Keçi Yoğurdu",
+    "category": "yogurt-ayran",
+    "description": "Keçi sütünden ev mayasıyla yapılan, kendine has aromalı, hafif ekşi yoğurt.",
+    "art": "jar",
+    "tone": "#EEF0E6",
+    "tag": "KEÇİ",
+    "variants": [
+      {
+        "id": "v-keciyog-500",
+        "name": "500 g",
+        "price": 140,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/keci-yogurdu.jpg"
+  },
+  {
+    "id": "p-labne",
+    "slug": "labne",
+    "name": "Labne",
+    "category": "yogurt-ayran",
+    "description": "Süzme yoğurttan yapılan, sürülebilir kıvamda, hafif tuzlu krem peynir. Kahvaltı ve mezeler için.",
+    "art": "jar",
+    "tone": "#F3EEE2",
+    "tag": "LABNE",
+    "variants": [
+      {
+        "id": "v-labne-400",
+        "name": "400 g",
+        "price": 150,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/labne.jpg"
+  },
+  {
+    "id": "p-beyaz-peynir",
+    "slug": "tam-yagli-beyaz-peynir",
+    "name": "Tam Yağlı Beyaz Peynir",
+    "category": "peynir",
+    "description": "Teneke salamurada en az 6 ay dinlenen, kıvamlı ve dengeli tuzlu beyaz peynir.",
+    "art": "cheese",
+    "tone": "#EEF0E6",
+    "badge": "Çok satan",
+    "variants": [
+      {
+        "id": "v-beyaz-500",
+        "name": "500 g",
+        "price": 210,
+        "inStock": true
+      },
+      {
+        "id": "v-beyaz-1kg",
+        "name": "1 kg",
+        "price": 395,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/tam-yagli-beyaz-peynir.jpg"
+  },
+  {
+    "id": "p-eski-kasar",
+    "slug": "eski-kasar",
+    "name": "Eski Kaşar",
+    "category": "peynir",
+    "description": "12 ay olgunlaştırılmış, keskin aromalı, kesildikçe kokusu yayılan eski kaşar.",
+    "art": "wheel",
+    "tone": "#F4E6C4",
+    "variants": [
+      {
+        "id": "v-kasar-500",
+        "name": "500 g",
+        "price": 340,
+        "inStock": true
+      },
+      {
+        "id": "v-kasar-1kg",
+        "name": "1 kg",
+        "price": 660,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/eski-kasar.jpg"
+  },
+  {
+    "id": "p-lor",
+    "slug": "taze-lor",
+    "name": "Taze Lor",
+    "category": "peynir",
+    "description": "Hafif, tuzsuz ve yumuşak lor. Börek, salata ve kahvaltılar için.",
+    "art": "lor",
+    "tone": "#F1F1EC",
+    "variants": [
+      {
+        "id": "v-lor-500",
+        "name": "500 g",
+        "price": 90,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/taze-lor.jpg"
+  },
+  {
+    "id": "p-tulum",
+    "slug": "tulum-peyniri",
+    "name": "Tulum Peyniri",
+    "category": "peynir",
+    "description": "Deri tulumda olgunlaştırılan, ufalanan dokulu, keskin ve tuzlu geleneksel peynir.",
+    "art": "wheel",
+    "tone": "#F1F1EC",
+    "badge": "Usta işi",
+    "variants": [
+      {
+        "id": "v-tulum-500",
+        "name": "500 g",
+        "price": 320,
+        "inStock": true
+      },
+      {
+        "id": "v-tulum-1kg",
+        "name": "1 kg",
+        "price": 610,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/tulum-peyniri.jpg"
+  },
+  {
+    "id": "p-keci-peyniri",
+    "slug": "keci-peyniri",
+    "name": "Keçi Peyniri",
+    "category": "peynir",
+    "description": "Keçi sütünden, salamurada dinlendirilmiş, beyaz ve hafif keskin aromalı peynir.",
+    "art": "cheese",
+    "tone": "#EEF0E6",
+    "variants": [
+      {
+        "id": "v-kecip-500",
+        "name": "500 g",
+        "price": 290,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/keci-peyniri.jpg"
+  },
+  {
+    "id": "p-cokelek",
+    "slug": "cokelek",
+    "name": "Çökelek",
+    "category": "peynir",
+    "description": "Ayrandan elde edilen, az yağlı, ufalanan köy çökeleği. Börek ve gözleme için ideal.",
+    "art": "lor",
+    "tone": "#F3EEE2",
+    "variants": [
+      {
+        "id": "v-cokelek-500",
+        "name": "500 g",
+        "price": 110,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/cokelek.jpg"
+  },
+  {
+    "id": "p-taze-kasar",
+    "slug": "taze-kasar",
+    "name": "Taze Kaşar",
+    "category": "peynir",
+    "description": "Yumuşak dokulu, ılık eriyen, tostlarda ve kahvaltıda tercih edilen taze kaşar.",
+    "art": "wheel",
+    "tone": "#F6E7B0",
+    "variants": [
+      {
+        "id": "v-tkasar-500",
+        "name": "500 g",
+        "price": 260,
+        "inStock": true
+      },
+      {
+        "id": "v-tkasar-1kg",
+        "name": "1 kg",
+        "price": 495,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/taze-kasar.jpg"
+  },
+  {
+    "id": "p-orgu-peyniri",
+    "slug": "orgu-peyniri",
+    "name": "Örgü Peyniri",
+    "category": "peynir",
+    "description": "Elde çekilip örülen, lifli dokulu, çörek otlu Diyarbakır usulü örgü peyniri.",
+    "art": "cheese",
+    "tone": "#F1F1EC",
+    "variants": [
+      {
+        "id": "v-orgu-400",
+        "name": "400 g",
+        "price": 230,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/orgu-peyniri.jpg"
+  },
+  {
+    "id": "p-koy-tereyagi",
+    "slug": "koy-tereyagi",
+    "name": "Köy Tereyağı",
+    "category": "tereyagi-kaymak",
+    "description": "Yoğurttan yayıkla çıkarılan, hafif ekşimsi, sarı renkli köy tereyağı.",
+    "art": "butter",
+    "tone": "#F6E7B0",
+    "badge": "Yayık",
+    "variants": [
+      {
+        "id": "v-tereyag-500",
+        "name": "500 g",
+        "price": 380,
+        "inStock": true
+      },
+      {
+        "id": "v-tereyag-1kg",
+        "name": "1 kg",
+        "price": 740,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/koy-tereyagi.jpg"
+  },
+  {
+    "id": "p-manda-kaymagi",
+    "slug": "manda-kaymagi",
+    "name": "Manda Kaymağı",
+    "category": "tereyagi-kaymak",
+    "description": "Manda sütünden, odun ateşinde kat kat bağlanan kalın kaymak.",
+    "art": "cream",
+    "tone": "#F7EFD9",
+    "variants": [
+      {
+        "id": "v-kaymak-250",
+        "name": "250 g",
+        "price": 260,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/manda-kaymagi.jpg"
+  },
+  {
+    "id": "p-krema",
+    "slug": "krema",
+    "name": "Krema",
+    "category": "tereyagi-kaymak",
+    "description": "Taze sütten ayrılan yüksek yağlı krema. Çorbalara, tatlılara ve kahveye.",
+    "art": "bottle",
+    "tone": "#F7EFD9",
+    "tag": "KREMA",
+    "variants": [
+      {
+        "id": "v-krema-250",
+        "name": "250 ml",
+        "price": 95,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/krema.jpg"
+  },
+  {
+    "id": "p-sade-yag",
+    "slug": "sade-yag",
+    "name": "Sade Yağ",
+    "category": "tereyagi-kaymak",
+    "description": "Köy tereyağının yavaş ateşte eritilip süzülmesiyle elde edilen, yüksek ısıya dayanıklı sade yağ.",
+    "art": "jar",
+    "tone": "#F6E7B0",
+    "tag": "SADE YAĞ",
+    "variants": [
+      {
+        "id": "v-sadeyag-500",
+        "name": "500 g",
+        "price": 420,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/sade-yag.jpg"
+  },
+  {
+    "id": "p-set-kahvalti",
+    "slug": "pazar-kahvaltisi-seti",
+    "name": "Pazar Kahvaltısı Seti",
+    "category": "kahvalti-setleri",
+    "description": "Beyaz peynir, eski kaşar, köy tereyağı, kaymak ve süzme yoğurt. 4 kişilik.",
+    "art": "basket",
+    "tone": "#F4E6C4",
+    "badge": "Set",
+    "variants": [
+      {
+        "id": "v-set-pazar",
+        "name": "4 kişilik",
+        "price": 1190,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/pazar-kahvaltisi-seti.jpg"
+  },
+  {
+    "id": "p-set-peynir",
+    "slug": "peynir-tabagi-seti",
+    "name": "Peynir Tabağı Seti",
+    "category": "kahvalti-setleri",
+    "description": "Üç farklı olgunlukta peynir, lor ve ev yapımı tereyağı ile hazır tabak.",
+    "art": "board",
+    "tone": "#EEF0E6",
+    "variants": [
+      {
+        "id": "v-set-peynir",
+        "name": "Standart",
+        "price": 890,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/peynir-tabagi-seti.jpg"
+  },
+  {
+    "id": "p-set-haftalik",
+    "slug": "haftalik-sut-paketi",
+    "name": "Haftalık Süt Paketi",
+    "category": "kahvalti-setleri",
+    "description": "7 × 1 L günlük süt ve 1 kg süzme yoğurt. Haftanın her sabahı taze.",
+    "art": "crate",
+    "tone": "#E8EEF2",
+    "variants": [
+      {
+        "id": "v-set-haftalik",
+        "name": "1 hafta",
+        "price": 720,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/haftalik-sut-paketi.jpg"
+  },
+  {
+    "id": "p-set-koy",
+    "slug": "koy-kahvaltisi-seti",
+    "name": "Köy Kahvaltısı Seti",
+    "category": "kahvalti-setleri",
+    "description": "Beyaz peynir, taze kaşar, köy tereyağı, süzme yoğurt ve kaymak. 2 kişilik.",
+    "art": "basket",
+    "tone": "#F7EFD9",
+    "variants": [
+      {
+        "id": "v-set-koy",
+        "name": "2 kişilik",
+        "price": 690,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "/products/koy-kahvaltisi-seti.jpg"
+  }
+]

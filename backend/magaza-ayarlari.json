@@ -1,0 +1,77 @@
+{
+  "_okuyun": "seed.py bu dosyayı Saleor'a uygular. Boş bırakılan (\"\" veya null) alanlar atlanır; doldurduktan sonra `python seed.py ...` komutunu tekrar çalıştırmanız yeterli. Ayrıntılar: docs/ENTEGRASYON-HAZIRLIK.md",
+
+  "magazaAdi": "Seyit Keçeci Süt Ürünleri",
+
+  "firma": {
+    "_not": "Faturalarda, e-postalarda ve kargo hesaplamasında kullanılır. Hepsi doldurulunca uygulanır.",
+    "unvan": "",
+    "adres1": "",
+    "adres2": "",
+    "ilce": "",
+    "il": "",
+    "postaKodu": "",
+    "telefon": ""
+  },
+
+  "eposta": {
+    "_not": "Müşteri e-postalarındaki gönderen. Gönderim için ayrıca SMTP ayarı gerekir (bkz. rehber).",
+    "gonderenAdi": "Seyit Keçeci",
+    "gonderenAdres": ""
+  },
+
+  "sepet": {
+    "_not": "Ödeme sırasında stok bu süre boyunca müşteri adına ayrılır; aynı son ürünü iki kişi alamaz.",
+    "stokRezervasyonDakika": 15,
+    "urunBasinaAzamiAdet": 50
+  },
+
+  "kargo": {
+    "_not": "Kargo yöntemlerinde gösterilecek teslim süresi (iş günü).",
+    "enAzGun": 1,
+    "enFazlaGun": 2
+  },
+
+  "kdv": {
+    "_not": "Fiyatlar KDV dahil girilir ve gösterilir; oran değişse de satış fiyatı değişmez, yalnızca faturadaki KDV ayrımı değişir. Oranları mali müşavirinizle netleştirip 'oran' alanına yazın (örn. 1, 10, 20). null olan sınıflar oluşturulmaz.",
+    "siniflar": [
+      { "ad": "Süt ve süt ürünleri", "oran": null, "kategoriler": ["sut", "yogurt-ayran", "peynir", "tereyagi-kaymak"] },
+      { "ad": "Kahvaltı setleri", "oran": null, "kategoriler": ["kahvalti-setleri"] }
+    ]
+  },
+
+  "kuponlar": [
+    {
+      "_not": "Ana sayfada 'İlk siparişe özel %15: HOSGELDIN' yazıyor; bu kupon onu karşılar. Her e-posta adresi bir kez kullanabilir.",
+      "kod": "HOSGELDIN",
+      "ad": "Hoş geldin indirimi",
+      "yuzde": 15,
+      "musteriBasinaBirKez": true
+    }
+  ],
+
+  "koleksiyonlar": [
+    {
+      "slug": "cok-satanlar",
+      "ad": "Çok Satanlar",
+      "_not": "Ana sayfadaki 'Çok Satanlar' bölümü. Dashboard > Katalog > Koleksiyonlar'dan değiştirilebilir; seed.py yalnızca koleksiyon yoksa bu listeyle oluşturur.",
+      "urunler": ["gunluk-inek-sutu", "suzme-yogurt", "tam-yagli-beyaz-peynir", "koy-tereyagi"]
+    }
+  ],
+
+  "urunOzellikleri": {
+    "_not": "Ürün sayfasındaki bilgi kutucukları. Dashboard'da her ürünün 'Özellikler' bölümünden doldurulur; boş olanlarda sitedeki varsayılan metin görünür.",
+    "liste": [
+      { "slug": "saklama", "ad": "Saklama koşulu" },
+      { "slug": "icindekiler", "ad": "İçindekiler" },
+      { "slug": "raf-omru", "ad": "Raf ömrü" },
+      { "slug": "katki", "ad": "Katkı maddesi" }
+    ]
+  },
+
+  "guvenlik": {
+    "_not": "Saleor'un test amaçlı 'Dummy' ödeme eklentisi parayı çekmeden siparişi ödendi sayar; canlıda kapalı olmalı.",
+    "testOdemeEklentisiniKapat": true,
+    "kullanilmayanVarsayilanKanaliSil": true
+  }
+}

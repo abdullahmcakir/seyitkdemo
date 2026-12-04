@@ -1,0 +1,86 @@
+# Seyit Keçeci — Saleor backend (geliştirme ortamı)
+# Başlatma:  docker compose up -d
+# API:       http://localhost:8000/graphql/
+# Dashboard: http://localhost:9000/
+# Sürüm: SALEOR_VERSION / DASHBOARD_VERSION (çekirdek ve panelin ilk iki hanesi aynı olmalı).
+# Yükseltme adımları: docs/ENTEGRASYON-HAZIRLIK.md > Saleor sürümü
+name: seyitkececi-saleor
+
+x-saleor-env: &saleor-env
+  DATABASE_URL: postgres://saleor:saleor@db:5432/saleor
+  CACHE_URL: redis://redis:6379/0
+  CELERY_BROKER_URL: redis://redis:6379/1
+  SECRET_KEY: ${SALEOR_SECRET_KEY:-degistir-bunu-gelistirme-anahtari}
+  ALLOWED_HOSTS: localhost,127.0.0.1,api
+  ALLOWED_CLIENT_HOSTS: localhost,127.0.0.1
+  ALLOWED_GRAPHQL_ORIGINS: "*"
+  DASHBOARD_URL: http://localhost:9000/
+  PUBLIC_URL: http://localhost:8000/
+  DEFAULT_CHANNEL_SLUG: tr
+  DEFAULT_COUNTRY: TR
+  DEFAULT_CURRENCY: TRY
+  LANGUAGE_CODE: tr
+  TIME_ZONE: Europe/Istanbul
+  DEBUG: "True"
+  # Yerelde e-posta gönderimi yerine konsola yazar
+  EMAIL_URL: consolemail://
+
+services:
+  api:
+    image: ghcr.io/saleor/saleor:${SALEOR_VERSION:-3.23.49}
+    ports:
+      - "8000:8000"
+    environment: *saleor-env
+    depends_on: [db, redis]
+    volumes:
+      - saleor-media:/app/media
+    restart: unless-stopped
+
+  worker:
+    image: ghcr.io/saleor/saleor:${SALEOR_VERSION:-3.23.49}
+    command: celery --app saleor.celeryconf:app worker -E --loglevel=info
+    environment: *saleor-env
+    depends_on: [api, redis]
+    volumes:
+      - saleor-media:/app/media
+    restart: unless-stopped
+
+  # Zamanlanmış görevler (celery beat). Kampanya/indirim fiyatlarının hesaplanması,
+  # ürün arama indeksi ve süresi dolan sipariş/sepet temizliği buna bağlıdır.
+  # Saleor'un kendi zamanlayıcısı gerekir; varsayılan zamanlayıcı dakikalarca uyuyabiliyor.
+  beat:
+    image: ghcr.io/saleor/saleor:${SALEOR_VERSION:-3.23.49}
+    command: celery --app saleor.celeryconf:app beat --scheduler saleor.schedulers.schedulers.DatabaseScheduler --loglevel=info
+    environment: *saleor-env
+    depends_on: [api, redis]
+    restart: unless-stopped
+
+  dashboard:
+    image: ghcr.io/saleor/saleor-dashboard:${DASHBOARD_VERSION:-3.23.44}
+    ports:
+      - "9000:80"
+    environment:
+      API_URL: http://localhost:8000/graphql/
+    volumes:
+      # Türkçe çeviri katmanı — bkz. panel-ceviri/olustur.mjs
+      - ./panel-ceviri/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./panel-ceviri/dist/tr.js:/panel-ceviri/tr.js:ro
+    restart: unless-stopped
+
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: saleor
+      POSTGRES_PASSWORD: saleor
+      POSTGRES_DB: saleor
+    volumes:
+      - saleor-db:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+volumes:
+  saleor-db:
+  saleor-media:

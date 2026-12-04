@@ -1,0 +1,42 @@
+{
+  "_okuyun": "Bilgi sayfalarının ilk içerikleri. seed.py yalnızca Saleor'da OLMAYAN sayfaları oluşturur; sonrasında metinleri Dashboard > Modeling > Models bölümünden düzenleyin (bu dosyayı değil). Blok tipleri: p (paragraf), h (başlık), ul (madde listesi).",
+  "sayfalar": [
+    {
+      "slug": "hikayemiz",
+      "baslik": "Hikâyemiz",
+      "bloklar": [
+        { "p": "Ailemizden devraldığımız süt işini, aynı özen ve sabırla sürdürüyoruz. Hayvanlarımızın beslenmesinden sütün işlenmesine kadar her adımı kendimiz takip ediyoruz." },
+        { "h": "Ne yapıyoruz?" },
+        { "p": "Günlük süt, ev mayasıyla yoğurt ve ayran, tenekede dinlenen beyaz peynir, olgunlaştırılmış kaşar ve yayık tereyağı üretiyoruz. Ürünlerimizde koruyucu, süt tozu ya da nişasta kullanmıyoruz." },
+        { "h": "Nasıl ulaştırıyoruz?" },
+        { "p": "Siparişleriniz buz akülü, yalıtımlı kutularda soğuk zincir bozulmadan hazırlanır ve anlaşmalı kargo ile 1–2 iş günü içinde teslim edilir." }
+      ]
+    },
+    {
+      "slug": "teslimat-ve-iade",
+      "baslik": "Teslimat ve iade",
+      "bloklar": [
+        { "p": "Siparişler soğuk zincirle 1–2 iş günü içinde teslim edilir. Gıda ürünlerinde iade koşulları ve hasarlı teslimat süreci burada açıklanacaktır." }
+      ]
+    },
+    {
+      "slug": "cerez-politikasi",
+      "baslik": "Çerez politikası",
+      "bloklar": [{ "p": "Sitede kullanılan çerezler ve tercih yönetimi burada açıklanacaktır." }]
+    },
+    {
+      "slug": "kvkk",
+      "baslik": "KVKK aydınlatma metni",
+      "bloklar": [
+        { "p": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki aydınlatma metni burada yer alacaktır." }
+      ]
+    },
+    {
+      "slug": "mesafeli-satis",
+      "baslik": "Mesafeli satış sözleşmesi",
+      "bloklar": [
+        { "p": "6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği'ne uygun sözleşme metni burada yer alacaktır." }
+      ]
+    }
+  ]
+}

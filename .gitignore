@@ -1,0 +1,24 @@
+# Bağımlılıklar / derleme çıktıları
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+
+# Gizli bilgiler — asla repoya girmemeli
+.env
+.env.*
+!.env.example
+backend/YEREL-YONETICI.txt
+
+# Veritabanı yedekleri (kişisel veri / şifre hash'i içerebilir)
+backend/yedek/
+*.sql
+*.dump
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
